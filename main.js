@@ -102,8 +102,9 @@ function draw(i) {
   const cw = canvas.width, ch = canvas.height, iw = img.naturalWidth, ih = img.naturalHeight;
   const s = Math.max(cw / iw, ch / ih);
   const w = iw * s, h = ih * s;
-  let x = (cw - w) / 2 + cw * 0.08;
-  x = Math.min(cw * 0.12, Math.max(cw - w, x));
+  // begin iets naar rechts (ruimte voor de tekst), eindig gecentreerd zodat de hele buis in beeld is
+  let x = (cw - w) / 2 + cw * 0.1 * (1 - i / Math.max(1, frameCount - 1));
+  x = Math.min(0, Math.max(cw - w, x));
   ctx.fillStyle = STAGE_BG;
   ctx.fillRect(0, 0, cw, ch);
   ctx.drawImage(img, x, (ch - h) / 2, w, h);
