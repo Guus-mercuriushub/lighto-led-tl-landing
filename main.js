@@ -307,7 +307,7 @@ function setQty(q, from) {
   document.getElementById("orderCta").textContent = `Bestel ${q} ${q === 1 ? "buis" : "buizen"} bij Gloeilampgoedkoop`;
 
   document.getElementById("bbQty").textContent = q;
-  document.getElementById("bbPrice").textContent = `${euro(unit)} per stuk · totaal ${euro(total)}`;
+  document.getElementById("bbPrice").innerHTML = `<i>${euro(unit)} per stuk · </i>totaal ${euro(total)}`;
   setCtas();
 }
 qInput.addEventListener("input", () => setQty(qInput.value, "input"));
