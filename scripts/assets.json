@@ -1,0 +1,14 @@
+{
+  "images": {
+    "packshot": "https://gloeilampgoedkoop.nl/media/catalog/product/cache/1001ff160696c31b3305e30e519cabf4/6/0/6097716434483.png",
+    "einddop": "https://gloeilampgoedkoop.nl/media/catalog/product/6/0/6097716434483T8einddop.png",
+    "starter": "https://gloeilampgoedkoop.nl/media/catalog/product/6/0/6097716434483-3.png",
+    "lichtkleur": "https://gloeilampgoedkoop.nl/media/converted/wysiwyg/Lichtkleur_Lighto.webp",
+    "hero-start": "https://d8j0ntlcm91z4.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/hf_20261203_143945_0c741a19-2db7-4b37-bc7a-c0df774b51c8.png",
+    "hero-end": "https://d8j0ntlcm91z4.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/hf_20261203_144025_0c2ea97e-9200-4982-bbc9-7cb317608f69.png",
+    "scene-werkbank": "https://d8j0ntlcm91z4.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/hf_20261203_144137_9c8770a3-ee68-4973-b7e8-2c86e7b1adb5.png"
+  },
+  "square": ["packshot", "einddop", "starter"],
+  "video": "",
+  "fps": 24
+}
