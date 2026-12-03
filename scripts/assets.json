@@ -8,7 +8,11 @@
     "hero-end": "https://d8j0ntlcm91z4.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/hf_20261203_144025_0c2ea97e-9200-4982-bbc9-7cb317608f69.png",
     "scene-werkbank": "https://d8j0ntlcm91z4.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/hf_20261203_144137_9c8770a3-ee68-4973-b7e8-2c86e7b1adb5.png"
   },
-  "square": ["packshot", "einddop", "starter"],
-  "video": "",
+  "square": [
+    "packshot",
+    "einddop",
+    "starter"
+  ],
+  "video": "https://d8j0ntlcm91z4.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/hf_20261203_144124_ce63d490-73a9-4eed-b33c-26aa1a2f4dd2.mp4",
   "fps": 24
 }
